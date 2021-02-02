@@ -42,7 +42,7 @@
 你应该可以从官方固件包或你的定制 ROM 压缩包（如果使用的话）中解压出你所需要的文件。如果你仍然有问题，请到 [XDA-Developers](https://forum.xda-developers.com/) 寻找资源、指南、讨论，或者在你的设备的论坛上寻求帮助。
 
 - 将启动或恢复镜像复制到你的设备上。
-- 按下 Magisk 卡片（Card）中的 **安装** 按钮。
+- 在 Magisk Manager 中按下 Magisk 卡片上的 **安装** 按钮。
 - 如果你是在修补恢复镜像，请确保在选项中勾选 **「Recovery Mode」**。
   
   在大多数情况下，它应该已经被自动勾选。
@@ -79,7 +79,7 @@
 
 每个设备都有自己的组合键来启动到 Recovery 模式，例如 Galaxy S10 是（电源 + Bixby + 音量加）。一次快速的谷歌搜索应该很容易得到你的设备的相关信息。当你按下恢复模式组合键，设备震动并出现闪屏时，释放所有按钮以启动到含 Magisk 的系统。如果你决定启动到真实的 Recovery 模式，继续按着音量加，直到你看到 Recovery 界面。
 
-**在 Magisk in recovery 安装后（从关机开始）：**
+**在 Magisk in Recovery 安装后（从关机开始）：**
 
 - **（正常开机）→（无 Magisk 的系统）**
 - **（恢复模式键组合）→（闪屏）→（松开所有按键）→（含 Magisk 的系统）**
@@ -111,8 +111,8 @@
 ### 安装说明
 
 - 使用 [Frija](https://forum.xda-developers.com/s10-plus/how-to/tool-frija-samsung-firmware-downloader-t3910594) 或 [Samloader](https://forum.xda-developers.com/s10-plus/how-to/tool-samloader-samfirm-frija-replacement-t4105929) 直接从三星服务器下载最新的固件压缩包。
--  解压固件并将 `AP` tar 文件复制到你的设备上。它通常名为 `AP_[device_model_sw_ver].tar.md5`。
-- 按下 Magisk 卡片（Card）中的 **安装** 按钮。
+- 解压固件并将 `AP` tar 文件复制到你的设备上。它通常名为 `AP_[device_model_sw_ver].tar.md5`。
+- 在 Magisk Manager 中按下 Magisk 卡片上的 **安装** 按钮。
 - 如果你的设备 **没有** boot ramdisk，请确保在选项中勾选 **「Recovery Mode」**。
   
   在大多数情况下，它应该已经被自动勾选。
@@ -123,7 +123,7 @@
   `adb pull /sdcard/Download/magisk_patched.tar`
   
   **不要** 使用 MTP，因为据报告 MTP 会损坏文件。
-- 重新启动到 Download 模式。在电脑上打开 Odin，将 `magisk_patched.tar` 作为 `AP` 与原始固件中的 `BL`、`CP` 和 `CSC`（**不是** `HOME_CSC`，因为我们要 **擦拭数据**）一起刷入。这可能需要一些时间（>10 分钟）。
+- 重新启动到 Download 模式。在电脑上打开 Odin，将 `magisk_patched.tar` 作为 `AP` 与原始固件中的 `BL`、`CP` 和 `CSC`（**不是** `HOME_CSC`，因为我们要 **擦除数据**）一起刷入。这可能需要一些时间（>10 分钟）。
 - Odin 完成后，你的设备会重新启动。你可以继续进行标准的初始化设置。
   
   如果你卡在了启动循环中，如果答应的话做一次出厂设置。
