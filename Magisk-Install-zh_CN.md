@@ -25,7 +25,7 @@
 
 > **如果你的设备没有 boot ramdisk，请在安装后阅读 [Magisk in Recovery](#magisk-in-recovery) 部分。该部分的信息 非 常 重要！**。
 
-- 如果你正在使用三星设备并且 **SAR** 结果为 **Yes**，请检查 [自己的部分](#samsung-system-as-root)
+- 如果你正在使用三星设备并且 **SAR** 结果为 **Yes**，请检查 [自己的部分](#sumsung-system-as-root)
 - 如果你正在使用华为设备并且 **SAR** 结果为 **Yes**，请检查 [自己的部分](#huawei)
 
 否则，继续至 [Patching Images](#patching-images)。
